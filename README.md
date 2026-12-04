@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Number Guessing Game 🎯
 
 A simple Java-based Number Guessing Game developed as **Task 1 of the Ascent Labs Java Programming Internship**.
@@ -102,3 +103,6 @@ Total attempts: 3
 ---
 
 Developed as part of my Java programming learning journey.
+=======
+# Number-Guessing_java
+>>>>>>> e26c5d762ed59d748ee86461f793e621bd1e43ba
