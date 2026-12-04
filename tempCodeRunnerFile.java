@@ -1,0 +1,1 @@
+int guess=sc.nextInt();
